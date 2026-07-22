@@ -20,8 +20,6 @@ Binary image classification pipeline that distinguishes **COVID-19** from **Norm
 
 **Business context:** RT-PCR is the diagnostic gold standard but is slow and resource-intensive, creating bottlenecks during surges, particularly in low-resource settings. The goal is a CNN-based screening aid over chest radiographs to provide near-real-time triage signal, reducing dependency on lab-based testing and supporting faster clinical resource allocation.
 
-**Note:** This is a screening/triage-support concept, not a replacement for confirmatory diagnostic testing (see [Disclaimer](#disclaimer)).
-
 ## Dataset
 
 | File | Description |
